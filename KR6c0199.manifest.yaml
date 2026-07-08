@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6c0199/v1
+canonical_location: https://kanripo.org/bkk/KR6c0199/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6c0199_001.yaml, hash: 'sha256:6ac535d550ca29320ee44e38bde0968482f5f49af72e2b94da8834051335fe44'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6c0199_001.markers.yaml, hash: 'sha256:ffa2d2393e1296c4a2488d58fada2710877ecf6dd2dee1c6ead8c15fbf7821e9'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 2366
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0199_T_001-0011a03.h.1
+    span:
+    - body
+    - 0
+    - 2366
+  label: 般若心經祕鍵并序
+  type: section
+  level: 2
+metadata:
+  title: 般若心經祕鍵
+  identifiers:
+    krp: KR6c0199
+    canon: T
+    vol: '57'
+    'no': 2203A
+  tags:
+    kr-categories: KR6c
+  source:
+    repository: tls-texts
+    path: data/tls/KR6c0199.xml
+  edition:
+    short: bkk
+hash: sha256:538b35afe3b486f0896c849efdc63c0c0608b947eec49c983b96a5ba14b6faa8
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T

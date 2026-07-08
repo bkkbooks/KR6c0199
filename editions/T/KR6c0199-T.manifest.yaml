@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6c0199/T/v1
+canonical_location: https://kanripo.org/bkk/KR6c0199/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6c0199_001-T.yaml, hash: 'sha256:0ac436dc49b8862732adad52c19446ff122a06892081d9075d82282b7e2503ae'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6c0199_001-T.markers.yaml, hash: 'sha256:793d60121c9ef1898cdc3107dd841a528ce73bbc290a2f5a80167bc985eb2398'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 2366
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0199_T_001-0011a03.h.1
+    span:
+    - body
+    - 0
+    - 2366
+  label: 般若心經祕鍵并序
+  type: section
+  level: 2
+metadata:
+  title: 般若心經祕鍵
+  identifiers:
+    krp: KR6c0199
+    canon: T
+    vol: '57'
+    'no': 2203A
+  tags:
+    kr-categories: KR6c
+  source:
+    repository: tls-texts
+    path: data/tls/KR6c0199.xml
+  edition:
+    short: T
+hash: sha256:b8d3f10651430b0d188a445f4e1ed1058dbab47f9b773f71b7796d5de8c8b268
